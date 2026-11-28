@@ -475,6 +475,7 @@ main {
   border: 1px solid #478565;
   background: #fafff0a6;
 }
+
 .week,
 .days {
   display: grid;
