@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 
-const EVENT = new Date("2026-12-19T19:30:00-05:00");
+const EVENT = new Date("2026-12-19T19:00:00-05:00");
 const MAP = "https://maps.app.goo.gl/x1VNGNFMpaok7rDA8";
 
 type IconName = "heart" | "play" | "pause" | "pin" | "gift" | "dress" | "crown";
@@ -367,7 +367,7 @@ export default function App() {
           <div className="date-line">
             <span>Sábado</span>
             <strong>19</strong>
-            <span>7:30 p. m.</span>
+            <span>7:00 p. m.</span>
           </div>
           <h3>El gran día</h3>
           <Calendar />
@@ -388,7 +388,7 @@ export default function App() {
             <p>
               Cra. 4 #8-70
               <br />
-              <strong>barrio Dinamon</strong>
+              <strong>barrio Dinamon, Villagorgona</strong>
             </p>
             <a href={MAP} target="_blank" rel="noreferrer">
               Ver ubicación

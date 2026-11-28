@@ -485,6 +485,10 @@ main {
   font-size: 12px;
   margin-bottom: 11px;
 }
+.week b:nth-child(3)::after {
+  content: " –";
+  margin-left: 2px;
+}
 .days span {
   height: 28px;
   display: grid;
