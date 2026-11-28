@@ -478,16 +478,19 @@ main {
 .week,
 .days {
   display: grid;
-  grid-template-columns: repeat(7, 1fr);
+  grid-template-columns: repeat(7, minmax(0, 1fr));
   gap: 7px;
+}
+
+.week b {
+  display: block;
+  min-width: 0;
+  text-align: center;
+  white-space: nowrap;
 }
 .week {
   font-size: 12px;
   margin-bottom: 11px;
-}
-.week b:nth-child(3)::after {
-  content: " –";
-  margin-left: 2px;
 }
 .days span {
   height: 28px;
